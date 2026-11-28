@@ -82,6 +82,14 @@ opkg install smart-photo
 
 ## 📱 Клиентские приложения
 
+- **SmartPhoto Desktop (Windows 10/11 и Linux)**: автономное приложение для ПК с 360°-просмотрщиком (`.insv`/`.insp`/GPano), HEIC/RAW, единой лентой ПК + роутер, фоновой автовыгрузкой, импортом с USB/SD-карт и многопоточным ускорением PowerBoost (с автозагрузкой `FFmpeg-mini`):
+  - 🪟 **Windows x64**: [Скачать smart-photo-desktop.exe](https://github.com/snakelair/Keenetic/raw/main/bin/smart-photo-desktop.exe) ([FFmpeg-mini для Windows](https://github.com/snakelair/Keenetic/raw/main/bin/ffmpeg-mini-windows-amd64.exe))
+  - 🐧 **Linux (Ubuntu, Debian, Mint, Fedora, Arch, openSUSE, Raspberry Pi OS)** — установка в 1 команду (с `FFmpeg-mini` и ярлыком в меню):
+    ```bash
+    curl -sSL https://raw.githubusercontent.com/snakelair/Keenetic/main/install-desktop.sh | sh
+    ```
+    Или ручное скачивание: [Linux x64 (amd64)](https://github.com/snakelair/Keenetic/raw/main/bin/smart-photo-desktop-linux-amd64) • [Linux ARM64](https://github.com/snakelair/Keenetic/raw/main/bin/smart-photo-desktop-linux-arm64) ([FFmpeg-mini Linux x64](https://github.com/snakelair/Keenetic/raw/main/bin/ffmpeg-mini-linux-amd64) • [FFmpeg-mini Linux ARM64](https://github.com/snakelair/Keenetic/raw/main/bin/ffmpeg-mini-linux-arm64))
+  - 📖 Подробная инструкция по установке, трею, ассоциациям файлов и FFmpeg для Windows и Linux — в [USER_GUIDE.md](USER_GUIDE.md#5-smartphoto-desktop-%D0%B4%D0%BB%D1%8F-windows-%D0%B8-linux).
 - **SmartPhoto (Android)**: фоновая автоматическая синхронизация фотографий со смартфонов по Wi-Fi.  
   👉 [Скачать SmartPhotoAndroid.apk](https://github.com/snakelair/Keenetic/raw/main/apk/SmartPhotoAndroid.apk)
 - **SmartPhotoTV (Android TV)**: просмотр фотоархива на экране телевизора с поддержкой пульта ДУ.  

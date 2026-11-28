@@ -43,9 +43,9 @@ Depends: ca-certificates
 Section: multimedia
 Architecture: mips-3.4
 Maintainer: SmartPhoto Team
-MD5Sum: 4fbc7ca22a1b56b4fbde2aec40cfc7d0
-SHA256Sum: 743d47152a65735fa8e9c9774101b27e9f147471de3f42a19e03ca72fbbb5099
-Size: 5267598
+MD5Sum: 3c09ac51de8882f918f3b098c863e504
+SHA256Sum: 9052445f1db4055676c86164cd44a7a063eace9f6d177aeb0995b6a19abd10a1
+Size: 5311226
 Filename: smart-photo_1.1.1_mips-3.4.ipk
 Description: Google Photos-like photo manager and viewer daemon for USB storage with modern Web UI on Keenetic Entware routers.
 
@@ -54,9 +54,9 @@ Version: 1.1.2
 Section: multimedia
 Architecture: mips-3.4
 Maintainer: SmartPhoto Team
-MD5Sum: 887394f6aec0b8bd0ad3b203d7cd487c
-SHA256Sum: 81e1f107149a7296670df3a3b5befba4838601202ff0919add929630e01864fa
-Size: 1682146
+MD5Sum: be08d4c648fe9c568ba4ddcd54ac9114
+SHA256Sum: 46273a3b49b0abeab3d40d11151426d9070e622ee396f056c0bc8d56fe2bc16a
+Size: 1683606
 Filename: ffmpeg-mini_1.1.2_mips-3.4.ipk
 Description: Lightweight Pure Go video thumbnail processor and companion cover extractor for Keenetic routers.
 

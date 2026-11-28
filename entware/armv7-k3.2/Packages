@@ -43,9 +43,9 @@ Depends: ca-certificates
 Section: multimedia
 Architecture: armv7-3.2
 Maintainer: SmartPhoto Team
-MD5Sum: cc146529a155f1fe9b721180e7426bdb
-SHA256Sum: 2a00679e28747a52d093aab9efcd61a88b41552f3eeed19c6876db75b52041fe
-Size: 5377588
+MD5Sum: 25bd29ddc2d4fab2f927322931b5e2e5
+SHA256Sum: b7ac0c214e480f6945b063e5f596a83c94fb5a4df4f987595f973850a98a989f
+Size: 5425494
 Filename: smart-photo_1.1.1_armv7-3.2.ipk
 Description: Google Photos-like photo manager and viewer daemon for USB storage with modern Web UI on Keenetic Entware routers.
 
@@ -54,9 +54,9 @@ Version: 1.1.2
 Section: multimedia
 Architecture: armv7-3.2
 Maintainer: SmartPhoto Team
-MD5Sum: a1f69ae69b7f024b90be201e0c081b1c
-SHA256Sum: 3496bb7ba33e9755be39dbdd567cc628327f7163185e9bffe5a46cd0f979e12d
-Size: 1698966
+MD5Sum: a51f5c681c887e06f9b27d8a3ee005ee
+SHA256Sum: 6c3ad7d0a0befdc7d81047b719456892e183c0edf0c2f0105ee7fab1b64d14d0
+Size: 1700502
 Filename: ffmpeg-mini_1.1.2_armv7-3.2.ipk
 Description: Lightweight Pure Go video thumbnail processor and companion cover extractor for Keenetic routers.
 

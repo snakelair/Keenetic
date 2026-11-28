@@ -43,9 +43,9 @@ Depends: ca-certificates
 Section: multimedia
 Architecture: mipsel-3.4
 Maintainer: SmartPhoto Team
-MD5Sum: df95caf08003a93e53ff01198cf4e3a2
-SHA256Sum: 7e7f7b6c1da22094462e235e1a3b3715c3148200646b4467f8caf1511fe19da2
-Size: 5200748
+MD5Sum: 144e82ed90356c6b5a0155d4dadfb96f
+SHA256Sum: 88935c62305994e469cc5ca80a2216cb227c685f46a3a07c10ba07e0c59b9dd2
+Size: 5245831
 Filename: smart-photo_1.1.1_mipsel-3.4.ipk
 Description: Google Photos-like photo manager and viewer daemon for USB storage with modern Web UI on Keenetic Entware routers.
 
@@ -54,9 +54,9 @@ Version: 1.1.2
 Section: multimedia
 Architecture: mipsel-3.4
 Maintainer: SmartPhoto Team
-MD5Sum: 130f13a34760989dee63c8a849625ad8
-SHA256Sum: cc3743332263a21bfedb5e8ab2a6f7b86c599430602705ba2fc16b743262c341
-Size: 1653270
+MD5Sum: 7507117781c6f1665ff7c49dca5c8307
+SHA256Sum: a820bea6c3a17cbf93f083c4c672699b33c9e303c8a97ad1406f81f45b232b06
+Size: 1655258
 Filename: ffmpeg-mini_1.1.2_mipsel-3.4.ipk
 Description: Lightweight Pure Go video thumbnail processor and companion cover extractor for Keenetic routers.
 

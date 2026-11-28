@@ -34,13 +34,13 @@
 
 ### 3. 📷 `smart-photo` (v1.1.1)
 **Персональный домашний фотосервер в стиле Google Photos прямо на роутере Keenetic для подключенных USB-накопителей:**
-- Бесконечная лента фотохроники (Infinite Scroll) с быстрым отображением.
-- Сканирование и просмотр фото и видео с подключенных по USB накопителей (флешки, HDD, SSD).
-- Мгновенная генерация и кэширование миниатюр на лету.
-- Полноэкранный просмотрщик (Lightbox) с зумом, слайд-шоу и просмотром EXIF-метаданных (камера, выдержка, диафрагма, GPS).
-- Автоматическая группировка по датам, папкам и альбомам.
+- Бесконечная лента фотохроники (Infinite Scroll) с быстрым отображением и фильтрацией по медиатипам.
+- Сканирование и просмотр фото, видео, камерных RAW, Live/Motion Photos и 360°-панорам (`.insp`, `.insv`, GPano) с USB-накопителей.
+- Мгновенная генерация и кэширование миниатюр/4K-превью на лету, HLS-транскодирование несовместимых видео и субтитры (`.srt` → WebVTT).
+- Полноэкранный просмотрщик (Lightbox) с зумом, слайд-шоу, 360°-плеером и EXIF/GPS-данными.
+- Автоматическая группировка по датам, папкам, альбомам, поездкам и распознавание лиц (совместный анализ ПК + смартфон).
 - **Веб-интерфейс:** `http://192.168.1.1:8003`
-- [📷 **Руководство пользователя Smart-Photo (smart_photo_USER_GUIDE.md)**](smart_photo_USER_GUIDE.md)
+- [📷 **Руководство пользователя Smart-Photo (smart_photo_USER_GUIDE.md)**](smart_photo_USER_GUIDE.md) • [💻 **Настольный клиент Desktop (Windows и Linux)**](#-настольное-приложение-smartphoto-desktop-windows-и-linux)
 
 ---
 
@@ -258,6 +258,26 @@ opkg update
 | **🎮 QuakeLive-VPN** | Игровой стелс-клиент для Android со сверхнизким пингом и защитой от DPI | [QuakeLiveVPN.apk](https://github.com/snakelair/Keenetic/raw/main/apk/QuakeLiveVPN.apk) | <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://github.com/snakelair/Keenetic/raw/main/apk/QuakeLiveVPN.apk" width="140" alt="QR QuakeLive-VPN" /> |
 | **📸 SmartPhotoSync** | Фоновая автосинхронизация фото и видео со смартфона на USB-накопитель роутера | [SmartPhotoAndroid.apk](https://github.com/snakelair/Keenetic/raw/main/apk/SmartPhotoAndroid.apk) | <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://github.com/snakelair/Keenetic/raw/main/apk/SmartPhotoAndroid.apk" width="140" alt="QR SmartPhotoSync" /> |
 | **📺 SmartPhotoTV** | Фотогалерея и медиаплеер для смарт-телевизоров и приставок Android TV с пультом ДУ | [SmartPhotoTV.apk](https://github.com/snakelair/Keenetic/raw/main/apk/SmartPhotoTV.apk) | <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://github.com/snakelair/Keenetic/raw/main/apk/SmartPhotoTV.apk" width="140" alt="QR SmartPhotoTV" /> |
+
+---
+
+## 💻 Настольное приложение SmartPhoto Desktop (Windows и Linux)
+
+Нативный клиент и системный просмотрщик (Pure Go, `CGO_ENABLED=0`) с единой лентой ПК + роутер, фоновой автовыгрузкой папок, мастером импорта с USB/SD-карт, 360°-плеером (`.insv`/`.insp`) и многопоточным ускорением PowerBoost (генерация превью и распознавание лиц).
+
+| Платформа | Клиент SmartPhoto Desktop | Вспомогательный `ffmpeg-mini` (докачивается автоматически) |
+| :--- | :--- | :--- |
+| **🪟 Windows 10 / 11 (x64)** | [smart-photo-desktop.exe](https://github.com/snakelair/Keenetic/raw/main/bin/smart-photo-desktop.exe) | [ffmpeg-mini-windows-amd64.exe](https://github.com/snakelair/Keenetic/raw/main/bin/ffmpeg-mini-windows-amd64.exe) |
+| **🐧 Linux x86_64 (Ubuntu, Debian, Mint, Fedora, Arch, openSUSE)** | [smart-photo-desktop-linux-amd64](https://github.com/snakelair/Keenetic/raw/main/bin/smart-photo-desktop-linux-amd64) | [ffmpeg-mini-linux-amd64](https://github.com/snakelair/Keenetic/raw/main/bin/ffmpeg-mini-linux-amd64) |
+| **🐧 Linux ARM64 (Raspberry Pi 4/5, ARM-ПК)** | [smart-photo-desktop-linux-arm64](https://github.com/snakelair/Keenetic/raw/main/bin/smart-photo-desktop-linux-arm64) | [ffmpeg-mini-linux-arm64](https://github.com/snakelair/Keenetic/raw/main/bin/ffmpeg-mini-linux-arm64) |
+
+### Быстрая установка Desktop
+- **Windows**: скачайте и запустите `smart-photo-desktop.exe` (при запросе SmartScreen нажмите *«Подробнее» → «Выполнить в любом случае»*). При первом старте `ffmpeg-mini` загрузится автоматически в `%APPDATA%\SmartPhoto\bin`. Полный `ffmpeg` при необходимости устанавливается в 1 клик в **Настройки → Общие**.
+- **Linux** (установка бинарника, `ffmpeg-mini`, ярлыка в меню и MIME-ассоциаций в 1 команду):
+  ```bash
+  curl -sSL https://raw.githubusercontent.com/snakelair/Keenetic/main/install-desktop.sh | sh
+  ```
+- Подробная инструкция для Windows и Linux (трей, автозапуск, ассоциации файлов, ручная установка FFmpeg): [smart_photo_USER_GUIDE.md](smart_photo_USER_GUIDE.md#5-smartphoto-desktop-%D0%B4%D0%BB%D1%8F-windows-%D0%B8-linux).
 
 ---
 

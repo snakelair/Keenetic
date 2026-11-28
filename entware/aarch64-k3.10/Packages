@@ -43,9 +43,9 @@ Depends: ca-certificates
 Section: multimedia
 Architecture: aarch64-3.10
 Maintainer: SmartPhoto Team
-MD5Sum: 200d4a4e6a8b3e1a380ee066f5ce8072
-SHA256Sum: a2bb4c0f654524eadf57166a1eff65ca10eb9ddeb59d83797a43f39b0095bdbe
-Size: 5111436
+MD5Sum: d1be14e61d80826b1312b18e8da68c65
+SHA256Sum: 5e3b3c5119b4a18a18a4032f6320c8fa4787e193a6bae41a76cd7b0b5841b37c
+Size: 5145675
 Filename: smart-photo_1.1.1_aarch64-3.10.ipk
 Description: Google Photos-like photo manager and viewer daemon for USB storage with modern Web UI on Keenetic Entware routers.
 
@@ -54,9 +54,9 @@ Version: 1.1.2
 Section: multimedia
 Architecture: aarch64-3.10
 Maintainer: SmartPhoto Team
-MD5Sum: 69043b2fa8c7a92d945e116cbf2634f7
-SHA256Sum: 52409f193399251efe893139c59c2362a373ba23e10a5ff07b2b34cebc10fb9e
-Size: 1661696
+MD5Sum: 2339a03570365711619b072dbeb5d379
+SHA256Sum: b02ebb5230e1db48f5eac94ad0710bf119d9260bce12f6c22950c60c1118360d
+Size: 1663739
 Filename: ffmpeg-mini_1.1.2_aarch64-3.10.ipk
 Description: Lightweight Pure Go video thumbnail processor and companion cover extractor for Keenetic routers.
 
