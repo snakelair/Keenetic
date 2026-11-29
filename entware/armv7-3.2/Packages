@@ -61,15 +61,15 @@ Filename: ffmpeg-mini_1.1.2_armv7-3.2.ipk
 Description: Lightweight Pure Go video thumbnail processor and companion cover extractor for Keenetic routers.
 
 Package: smart-nvr
-Version: 1.0.4
+Version: 1.0.5
 Depends: ca-certificates
 Section: multimedia
 Architecture: armv7-3.2
 Maintainer: SmartNVR Team
 Description: SmartNVR Keenetic Gateway Video Proxy & NVR Suite with Web UI.
 Priority: optional
-MD5Sum: 8a77f573d0d2262b2b938a18eada61bd
-SHA256Sum: bb4716503aff520eb6593175d77106e79b394bf6114806d4c41d78b8bb52993e
-Size: 4259532
-Filename: smart-nvr_1.0.4_armv7-3.2.ipk
+MD5Sum: 04ec8f0deda877cca4c33afefd9f861d
+SHA256sum: 1e2a8281cf422e4a3ca10e81e3f808377350595ba9461fb742ff6766745f03f2
+Size: 4434185
+Filename: smart-nvr_1.0.5_armv7-3.2.ipk
 

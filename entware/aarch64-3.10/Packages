@@ -61,15 +61,15 @@ Filename: ffmpeg-mini_1.1.2_aarch64-3.10.ipk
 Description: Lightweight Pure Go video thumbnail processor and companion cover extractor for Keenetic routers.
 
 Package: smart-nvr
-Version: 1.0.4
+Version: 1.0.5
 Depends: ca-certificates
 Section: multimedia
 Architecture: aarch64-3.10
 Maintainer: SmartNVR Team
 Description: SmartNVR Keenetic Gateway Video Proxy & NVR Suite with Web UI.
 Priority: optional
-MD5Sum: 3edfc1e567c28a0ad767cc00e7636642
-SHA256Sum: 9230f70a55978a9be79bfdeb23da9d98919fc17869179ea9df6769c4439eba03
-Size: 4008763
-Filename: smart-nvr_1.0.4_aarch64-3.10.ipk
+MD5Sum: 24230c9e5355ef298996b64f161e2b1a
+SHA256sum: 97bed4bad5bc6d8e7198e8ba937b4ab2bf32c8aa82b0ff1749b956fe56f98cb6
+Size: 4183369
+Filename: smart-nvr_1.0.5_aarch64-3.10.ipk
 
