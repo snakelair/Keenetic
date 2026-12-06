@@ -61,15 +61,15 @@ Filename: ffmpeg-mini_1.1.2_mips-3.4.ipk
 Description: Lightweight Pure Go video thumbnail processor and companion cover extractor for Keenetic routers.
 
 Package: smart-nvr
-Version: 1.0.5
+Version: 1.0.6
 Depends: ca-certificates
 Section: multimedia
 Architecture: mips-3.4
 Maintainer: SmartNVR Team
 Description: SmartNVR Keenetic Gateway Video Proxy & NVR Suite with Web UI.
 Priority: optional
-MD5Sum: 2a0f8d21789ec74dcbd43138f290a023
-SHA256sum: f7fdb546e9b1366f63ef0a860bd67c1fac75795d17e2647ad896a32a523f231e
-Size: 4307260
-Filename: smart-nvr_1.0.5_mips-3.4.ipk
+MD5Sum: f20e2b502bc5027e28ec01483bea6891
+SHA256sum: c089cd39cc69c179fb966de84c9405f7f5f451ecc03a2c7ec35b1b0121d974c1
+Size: 4336048
+Filename: smart-nvr_1.0.6_mips-3.4.ipk
 
